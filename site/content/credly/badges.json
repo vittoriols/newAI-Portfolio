@@ -1,6 +1,6 @@
 {
   "username": "vittorio-loris-simonetti",
-  "syncedOn": "2026-11-23",
+  "syncedOn": "2026-11-30",
   "badges": [
     {
       "id": "b68a0d69-1f12-4b4e-8e00-f01ec2bdee88",
@@ -1022,14 +1022,14 @@
       ]
     },
     {
-      "id": "327ef791-956c-4958-b305-5fb9aa7a14e0",
+      "id": "3149b914-33c6-47e8-8fee-eec68eff2aae",
       "name": "Discovering SAP Process Orchestration - Record of Achievement",
       "issuer": "SAP",
       "issuedOn": "2024-07-08",
-      "expiresOn": null,
+      "expiresOn": "2026-11-21",
       "type": "Learning",
       "level": "Foundational",
-      "url": "https://www.credly.com/badges/327ef791-956c-4958-b305-5fb9aa7a14e0",
+      "url": "https://www.credly.com/badges/3149b914-33c6-47e8-8fee-eec68eff2aae",
       "image": "https://images.credly.com/images/f16e639d-ecfa-44eb-9194-27289ff67e50/image.png",
       "skills": [
         "Create Sender and Receiver with Communication Channels",
@@ -1208,14 +1208,14 @@
       ]
     },
     {
-      "id": "74d51281-1449-4973-a626-3674ae3ea8ac",
+      "id": "1e7b141c-4d23-4d3d-a955-b2c262d2291b",
       "name": "Creating Applications and Extensions using SAP Build Code - Record of Achievement",
       "issuer": "SAP",
       "issuedOn": "2024-04-05",
-      "expiresOn": null,
+      "expiresOn": "2026-11-21",
       "type": "Learning",
       "level": "Foundational",
-      "url": "https://www.credly.com/badges/74d51281-1449-4973-a626-3674ae3ea8ac",
+      "url": "https://www.credly.com/badges/1e7b141c-4d23-4d3d-a955-b2c262d2291b",
       "image": "https://images.credly.com/images/4b37b444-be60-41ec-a979-b61a3fc92217/image.png",
       "skills": [
         "Application development using SAP Build Code's AI-enhanced capabilities",
@@ -1822,14 +1822,14 @@
       ]
     },
     {
-      "id": "9b2cf042-aa11-4013-ac9a-2bee8d623ad6",
+      "id": "308d1944-a747-4897-b6f7-cd9f606b9d9c",
       "name": "Learning the Basics of ABAP Programming on SAP BTP - Record of Achievement",
       "issuer": "SAP",
       "issuedOn": "2023-03-13",
-      "expiresOn": null,
+      "expiresOn": "2026-11-21",
       "type": "Learning",
       "level": "Foundational",
-      "url": "https://www.credly.com/badges/9b2cf042-aa11-4013-ac9a-2bee8d623ad6",
+      "url": "https://www.credly.com/badges/308d1944-a747-4897-b6f7-cd9f606b9d9c",
       "image": "https://images.credly.com/images/62904b7d-0e7f-4393-9a0d-74ebf58fcb1c/image.png",
       "skills": [
         "ABAP application development on SAP BTP, ABAP environment",
